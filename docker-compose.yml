@@ -1,0 +1,10 @@
+
+services:
+  web:
+    image: nginx
+    ports:
+        - 5002:80
+  database:
+    image: redis
+    ports:
+        - 5003:6379
